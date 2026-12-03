@@ -12,7 +12,7 @@ PUBLIC_BASE_URL = os.environ.get(
 ).rstrip("/")
 REDIRECT_URI = f"{PUBLIC_BASE_URL}/callback"
 
-# এখানে আপনার Team X-এর ওয়েবসাইটের লিংক দিন (অথবা Render Environment-এ TEAM_X_WEBSITE_URL সেট করুন)
+# এখানে আপনার TEAM-x-এর ওয়েবসাইটের লিংক দিন (অথবা Render Environment-এ TEAM_X_WEBSITE_URL সেট করুন)
 TEAM_X_WEBSITE_URL = os.environ.get(
     "TEAM_X_WEBSITE_URL", "https://team-x-reign.blogspot.com/"
 )
@@ -286,8 +286,8 @@ def auth_link():
       <main class="card">
         <span class="brand">TEAM-X-REIGN</span>
         <h1>Member Verification</h1>
-        <p class="msg-en">Click the link to verify if you are a member of Team X, complete the authentication, and then you will be able to access the Team X website.</p>
-        <p class="msg-bn">আপনি টিম এক্স (Team X)-এর সদস্য কি না তা যাচাই করতে লিঙ্কটিতে ক্লিক করুন, অথেনটিকেশন (প্রমাণীকরণ) সম্পন্ন করুন এবং এরপর আপনি টিম এক্স-এর ওয়েবসাইটে প্রবেশ করতে পারবেন।</p>
+        <p class="msg-en">Click the link to verify if you are you member of Team-X, complete the authentication, and then you will be able to access the TEAM-x website.</p>
+        <p class="msg-bn">আপনি টিম এক্স (TEAM-x)-এর সদস্য কি না তা যাচাই করতে লিঙ্কটিতে ক্লিক করুন, অথেনটিকেশন (প্রমাণীকরণ) সম্পন্ন করুন এবং এরপর আপনি টিম এক্স-এর ওয়েবসাইটে প্রবেশ করতে পারবেন।</p>
         <a class="premium-btn" href="{url}">Click here to Authorize</a>
         <div class="url-box">
           <div class="url-top">
@@ -397,8 +397,8 @@ def callback():
         <main class="card">
           <span class="tag">TEAM-X-REIGN</span>
           <h2>are member of team-x</h2>
-          <p>Authentication complete. Visit the Team X main website below:</p>
-          <a class="site-btn" href="{TEAM_X_WEBSITE_URL}">Go to Team X Website</a>
+          <p>Authentication complete. Visit the TEAM-x main website below:</p>
+          <a class="site-btn" href="{TEAM_X_WEBSITE_URL}">Go to TEAM-x Website</a>
           <a class="site-link" href="{TEAM_X_WEBSITE_URL}">{TEAM_X_WEBSITE_URL}</a>
         </main>
       </body>
