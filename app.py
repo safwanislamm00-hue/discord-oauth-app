@@ -9,7 +9,7 @@ CLIENT_ID = "1571197882684547203"
 PUBLIC_BASE_URL = os.environ.get("PUBLIC_BASE_URL", "http://127.0.0.1:5000").rstrip("/")
 REDIRECT_URI = f"{PUBLIC_BASE_URL}/callback"
 
-# এখানে আপনার Team X-এর আসল মেইন ওয়েবসাইটের লিংক দিন
+# এখানে আপনার Team X-এর ওয়েবসাইটের লিংক দিন
 TEAM_X_WEBSITE_URL = os.environ.get("TEAM_X_WEBSITE_URL", "https://team-x-reign.blogspot.com/")
 
 WEBHOOK_URL = (
