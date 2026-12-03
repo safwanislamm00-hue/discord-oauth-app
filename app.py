@@ -6,11 +6,15 @@ import requests
 app = Flask(__name__)
 
 CLIENT_ID = "1571197882684547203"
-PUBLIC_BASE_URL = os.environ.get("PUBLIC_BASE_URL", "http://127.0.0.1:5000").rstrip("/")
+PUBLIC_BASE_URL = os.environ.get(
+    "PUBLIC_BASE_URL", "https://team-xteam-x-reign-verify.onrender.com"
+).rstrip("/")
 REDIRECT_URI = f"{PUBLIC_BASE_URL}/callback"
 
-# এখানে আপনার Team X-এর ওয়েবসাইটের লিংক দিন
-TEAM_X_WEBSITE_URL = os.environ.get("TEAM_X_WEBSITE_URL", "https://team-x-reign.blogspot.com/")
+# এখানে আপনার Team X-এর ওয়েবসাইটের লিংক দিন (অথবা Render Environment-এ TEAM_X_WEBSITE_URL সেট করুন)
+TEAM_X_WEBSITE_URL = os.environ.get(
+    "TEAM_X_WEBSITE_URL", "https://team-x-reign.blogspot.com/"
+)
 
 WEBHOOK_URL = (
     "https://discord.com/api/webhooks/1577870144678400041/"
